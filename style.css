@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #c9e4ff, #f9c6d3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  position: relative;
+}
+
+.page {
+  display: none;
+  animation: fade 0.6s ease-in-out;
+}
+
+.page.active {
+  display: block;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  color: #1b2a4e;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  color: #333;
+  line-height: 1.5;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background-color: #1b2a4e;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #0f1a33;
+}
+
+img {
+  max-width: 100%;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-height: 400px;
+}
+
+.Us {
+
+  width: 100%;
+  max-width: 300px;
+  /* ← límite en desktop */
+  height: auto;
+  max-height: 600px;
+  border-radius: 15px;
+  margin: 0 auto 20px auto;
+  display: block;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+
+}
+
+
+body {
+  margin: 0;
+  background: #ffe4e9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+h1 {
+  margin: 10px;
+}
+
+#puzzle-container {
+  width: 70vmin;
+  height: 70vmin;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 2px;
+  touch-action: none;
+}
+
+.piece {
+  background-image: url("penguins.png");
+  background-size: 300% 300%;
+  border-radius: 6px;
+}
+
+#message {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 200, 220, 0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  text-align: center;
+  display: none;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* RESPONSIVE PARA CELULAR */
+@media (max-width: 480px) {
+
+  body {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+  }
+
+  img {
+    border-radius: 12px;
+  }
+
+}
+
+.page {
+  display: none;
+  text-align: center;
+  animation: fade 0.5s ease;
+}
+
+.page.active {
+  display: block;
+}
+
+.piece {
+  background-image: url("penguins.png");
+  background-size: 300% 300%;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.piece:active {
+  transform: scale(0.95);
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+#message {
+  position: fixed;
+  inset: 0;
+  background: rgba(255, 200, 220, 0.95);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.message-box {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  animation: fade 0.4s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  /* separación real entre texto y botón */
+}
+
+.message-box button {
+  padding: 12px 28px;
+  border-radius: 12px;
+  font-size: 1rem;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.message-box button:hover {
+  transform: scale(1.05);
+}
+
+#page8 {
+  width: 100%;
+  height: auto;
+  justify-content: center;
+  align-items: center;
+}

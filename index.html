@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Para ti 💙</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- PANTALLA 0 -->
+    <section class="page active" id="page0">
+      <h1>Armá el rompecabezas 🧩</h1>
+
+      <div id="puzzle-container"></div>
+
+      <div id="message" class="hidden">
+        <div class="message-box">
+          💕 Lo lograste 💕
+          <button onclick="continueAfterWin()">Continuar</button>
+        </div>
+      </div>
+    </section>
+    <!-- PANTALLA 1 -->
+    <section class="page" id="page1">
+      <h1>Hola.</h1>
+      <p>Rosangel, esto es para ti.</p>
+      <button onclick="nextPage()">
+        Continuar
+      </button>
+    </section>
+
+    <!-- PANTALLA 2 -->
+    <section class="page" id="page2">
+      <p>
+        Hay una frase que cada que la escucho me acuerda a nuestro amor,
+        creo que ya te la sabes, pero dice así,
+        simpre hay un amor, que sin ser el primero,
+        te hace olvidar todo, ese es amor verdadero.
+      </p>
+      <button onclick="nextPage()">Continuar</button>
+    </section>
+
+    <!-- VIÑETA 1 -->
+    <section class="page" id="page3">
+      <img src="ImagenesDePinguinos-01.jpg" alt="Viñeta 1">
+      <p>La probabilidad de que tú y yo existamos es tan pequeña que es prácticamente imposible.</p>
+      <button onclick="nextPage()">Siguiente</button>
+    </section>
+
+    <!-- VIÑETA 2 -->
+    <section class="page" id="page4">
+      <img src="ImagenesDePinguinos-02.jpg" alt="Viñeta 2">
+      <p>Que viviéramos al mismo tiempo, entre 7 mil millones de personas es aún más.</p>
+      <button onclick="nextPage()">Siguiente</button>
+    </section>
+
+    <!-- VIÑETA 3 -->
+    <section class="page" id="page5">
+      <img src="ImagenesDePinguinos-03.jpg" alt="Viñeta 3">
+      <p>Y haber encontrado en ti a mi otra mitad.</p>
+      <button onclick="nextPage()">Siguiente</button>
+    </section>
+
+    <!-- VIÑETA 4 -->
+    <section class="page" id="page6">
+      <img src="ImagenesDePinguinos-04.jpg" alt="Viñeta 4">
+      <p>Eso sí que es un milagro. Y aquí estamos. Nosotros juntos de nuevo por segunda vez lo es mucho mas.</p>
+      <button onclick="nextPage()">Siguiente</button>
+    </section>
+
+    <!-- viñeta 5 -->
+    <section class="page" id="page7">
+      <img src="imagenDePinguinos-05.png" alt="Viñeta 5" class="imagenGrande">
+      <p>Quiero que recuerdes que siempre estaré aquí para ti y lo mas importante de todo que,</p>
+      <button onclick="nextPage()">Siguiente</button>
+    </section>
+  </div>
+
+  </div>
+
+  <!-- FINAL -->
+  <section class="page" id="page8">
+    <h1>Te amo 💕</h1>
+    <p>Eres mi mayor tesoro y lo mas bonito que tengo en mi vida, espero que hayas tenido un lindo dia.</p>
+    <img src="Rosa&yo.jpeg" alt="Imagen final" class="Us">
+  </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
